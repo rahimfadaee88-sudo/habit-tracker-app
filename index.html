@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامه روزانه: چالش ۳۰ روزه کار عمیق</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body class="theme-carrot"> <div id="login-overlay">
+        <div id="login-modal">
+            <div class="login-avatar-container">
+                <img src="avatar-login.png" alt="آواتار ورود">
+            </div>
+            <h2>خرگوش عادت‌ها بیدار میشه!</h2>
+            <p>اسم و رمزت رو بگو تا با هم این ۳۰ روز رو شروع کنیم.</p>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="loginUsername">نام کاربری:</label>
+                    <input type="text" id="loginUsername" placeholder="نام قشنگت چیه؟" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">رمز عبور (الزامی):</label>
+                    <input type="password" id="loginPassword" placeholder="یه رمز بانمک بزن (مثلاً: هویج!)" required>
+                </div>
+                <button type="submit" id="loginBtn">بزن بریم! 🥕</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="container" id="app-container">
+        
+        <header>
+            <nav class="main-nav" id="mainNav">
+                <div class="user-greeting" id="userGreeting"></div>
+                <ul class="nav-links" id="navLinks">
+                    <li><button class="nav-close" id="navClose">✕</button></li>
+                    <li><a href="#" class="nav-link active" data-target="dashboard-page">داشبورد چالش</a></li>
+                    <li><a href="#" class="nav-link" data-target="stats-page">آمار من</a></li>
+                    <li class="theme-selector-container">
+                        <label>انتخاب تم:</label>
+                        <div class="theme-selector">
+                            <button class="theme-button theme-carrot" data-theme="theme-carrot" title="تم هویجی"></button>
+                            <button class="theme-button theme-ocean" data-theme="theme-ocean" title="تم اقیانوس"></button>
+                            <button class="theme-button theme-forest" data-theme="theme-forest" title="تم جنگل"></button>
+                            <button class="theme-button theme-dark" data-theme="theme-dark" title="تم کهکشانی (تاریک)"></button>
+                        </div>
+                    </li>
+                    <li class="logout-li"><button id="logoutBtn">خروج از حساب</button></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </nav>
+            <h1>برنامه روتین روزانه: قورت دادن قورباغه 🐸</h1>
+            <p>این برنامه بر اساس اصول **"کار عمیق"** و **"شروع با سخت‌ترین کار"** طراحی شده است. آن را با دقت انجام دهید.</p>
+        </header>
+        
+        <main id="dashboard-page" class="page active">
+            
+            <section class="focus-timer" id="focusTimer">
+                <h3>⏱️ تایمر کار عمیق (پومودورو)</h3>
+                <div class="timer-display" id="timerDisplay">25:00</div>
+                <div class="timer-controls">
+                    <button id="startFocusBtn" class="timer-btn primary">شروع کار (25 دقیقه)</button>
+                    <button id="startBreakBtn" class="timer-btn secondary">شروع استراحت (5 دقیقه)</button>
+                    <button id="pauseTimerBtn" class="timer-btn secondary" style="display: none;">توقف ⏸</button>
+                    <button id="resetTimerBtn" class="timer-btn tertiary">ریست 🔄</button>
+                </div>
+            </section>
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th style="width: 10%;">زمان ⏳</th>
+                        <th style="width: 15%;">بخش اصلی 🧠</th>
+                        <th style="width: 45%;">فعالیت کلیدی ✨</th>
+                        <th style="width: 30%;">هدف (بر اساس نکات شما) ✅</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="focus-zone"><td>۰۵:۱۵ - ۰۵:۳۰</td><td>شروع آرام و هوشیار</td><td>بیدار شدن، نوشیدن آب، آماده‌سازی ذهنی (دوری از شبکه‌های اجتماعی).</td><td>**نکته: بیدار شدن زود هنگام** برای داشتن زمان کافی.</td></tr>
+                    <tr><td>۰۵:۳۰ - ۰۶:۰۰</td><td>آماده‌سازی</td><td>صبحانه مغذی و آماده شدن برای مدرسه.</td><td>شروع روز با انرژی و بدون عجله.</td></tr>
+                    <tr><td>۰۶:۰۰ - ۱۵:۰۰</td><td>**بلوک مدرسه**</td><td>حضور فعال در کلاس، یادگیری و فعالیت‌های مدرسه.</td><td>(این بخش، کار اصلی روز شماست که قابل تغییر نیست).</td></tr>
+                    <tr class="break-zone"><td>۱۵:۰۰ - ۱۶:۰۰</td><td>**منطقه شارژ مجدد (بافر)**</td><td>استراحت فعال، ناهار/میان‌وعده سالم، پیاده‌روی کوتاه. **(مهم: دوری از گوشی برای استراحت ذهن)**.</td><td>**نکته: استراحت فعال**. بازیابی انرژی قبل از شروع کار عمیق.</td></tr>
+                    <tr class="focus-zone"><td>۱۶:۰۰ - ۱۷:۴۵</td><td>**۱. قورباغه را قورت بده (کار عمیق)**</td><td>**سخت‌ترین و مهم‌ترین تکلیف یا پروژه درسی**. (در محیط کار منظم و بدون حواس‌پرتی).</td><td>**نکته: سخت‌ترین کار در ابتدا** (در اوج تمرکز بعد از استراحت).</td></tr>
+                    <tr class="break-zone"><td>۱۷:۴۵ - ۱۸:۰۰</td><td>استراحت فعال ۲</td><td>حرکات کششی، نوشیدن آب، فاصله گرفتن از میز.</td><td>شارژ مجدد ذهنی برای بخش دوم کار.</td></tr>
+                    <tr class="focus-zone"><td>۱8:00 - 19:00</td><td>۲. کار عمیق (بخش دوم)</td><td>تکالیف بعدی یا مرور درس‌های سخت فردا.</td><td>**نکته: کار عمیق** برای تکمیل وظایف مهم.</td></tr>
+                    <tr><td>۱۹:۰۰ - ۲۰:۰۰</td><td>فعالیت‌های اجتماعی/ورزشی</td><td>شام، زمان با خانواده، یا فعالیت ورزشی سبک.</td><td>**نکته: اختصاص زمان به فعالیت‌های اجتماعی/ورزشی.**</td></tr>
+                    <tr><td>۲۰:۰۰ - ۲۱:۰۰</td><td>برنامه‌ریزی و کارهای سبک</td><td>آماده کردن وسایل فردا، مرور برنامه، کارهای سبک.</td><td>**نکته: برنامه‌ریزی روز بعد** برای شروع بدون استرس فردا.</td></tr>
+                    <tr class="night-zone"><td>۲۱:۰۰ - ۲۱:۴۵</td><td>روتین شبانه (آرامش)</td><td>**مطالعه کتاب غیر درسی، نوشتن ژورنال، مدیتیشن.** (دوری کامل از صفحه نمایش).</td><td>**نکته: روتین شبانه** برای آماده‌سازی ذهن برای خواب.</td></tr>
+                    <tr class="night-zone"><td>۲۱:۴۵ - ۰۵:۱۵</td><td>خواب کافی</td><td>خواب باکیفیت (حدود ۷.۵ ساعت).</td><td>**نکته: خواب کافی و باکیفیت** برای شارژ مجدد کامل.</td></tr>
+                </tbody>
+            </table>
+
+            <section class="challenge-tracker">
+                <div class="avatar-container" id="avatarContainer">
+                    <div class="avatar-reward-effect" id="avatarRewardEffect"></div> <img src="avatar.png" alt="آواتار راهنمای چالش">
+                </div>
+                <h2>🔥 چالش ۳۰ روزه کار عمیق 🔥</h2>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                    <span class="progress-text" id="progressText">0/30</span>
+                </div>
+                <p class="challenge-info">هر روز که برنامه را کامل کردید، روی شماره روز کلیک کنید. پیشرفت شما ذخیره خواهد شد.</p>
+                <div class="days-grid" id="daysGrid">
+                    <label class="day-item" for="day1"><input type="checkbox" id="day1" data-day="1" hidden><span class="day-number">روز ۱</span><span class="completion-status">🥕</span><div class="celebration-message"><p>آفرین! قورباغه اول را قورت دادی! ادامه بده.</p></div></label>
+                    <label class="day-item" for="day2"><input type="checkbox" id="day2" data-day="2" hidden><span class="day-number">روز ۲</span><span class="completion-status">🥕</span><div class="celebration-message"><p>دومین روز با موفقیت! تمرکزت بی‌نظیره!</p></div></label>
+                    <label class="day-item" for="day3"><input type="checkbox" id="day3" data-day="3" hidden><span class="day-number">روز ۳</span><span class="completion-status">🥕</span><div class="celebration-message"><p>حالا دیگه یک روتین شده! به پیشرفتت افتخار کن.</p></div></label>
+                    <label class="day-item" for="day4"><input type="checkbox" id="day4" data-day="4" hidden><span class="day-number">روز ۴</span><span class="completion-status">🥕</span><div class="celebration-message"><p>عالیه! نظم، قدرت می‌آفریند.</p></div></label>
+                    <label class="day-item" for="day5"><input type="checkbox" id="day5" data-day="5" hidden><span class="day-number">روز ۵</span><span class="completion-status">🥕</span><div class="celebration-message"><p>مقاومت کن! پنج روز دیگر گذشته است.</p></div></label>
+                    <label class="day-item" for="day6"><input type="checkbox" id="day6" data-day="6" hidden><span class="day-number">روز ۶</span><span class="completion-status">🥕</span><div class="celebration-message"><p>قدرت عادت شروع شده! ادامه بده تا تثبیت شود.</p></div></label>
+                    <label class="day-item" for="day7"><input type="checkbox" id="day7" data-day="7" hidden><span class="day-number">روز ۷</span><span class="completion-status">🥕</span><div class="celebration-message"><p>🎉 تبریک! اولین هفته موفق! شما یک فرد عمیق هستید.</p></div></label>
+                    <label class="day-item" for="day8"><input type="checkbox" id="day8" data-day="8" hidden><span class="day-number">روز ۸</span><span class="completion-status">🥕</span><div class="celebration-message"><p>بازگشت به کار! اوج تمرکزت در حال افزایش است.</p></div></label>
+                    <label class="day-item" for="day9"><input type="checkbox" id="day9" data-day="9" hidden><span class="day-number">روز ۹</span><span class="completion-status">🥕</span><div class="celebration-message"><p>عالیه! فقط کمی بیشتر تا دو رقمی شدن.</p></div></label>
+                    <label class="day-item" for="day10"><input type="checkbox" id="day10" data-day="10" hidden><span class="day-number">روز ۱۰</span><span class="completion-status">🥕</span><div class="celebration-message"><p>ده روز موفقیت پیوسته! سخت‌ترین بخش را گذراندی.</p></div></label>
+                    <label class="day-item" for="day11"><input type="checkbox" id="day11" data-day="11" hidden><span class="day-number">روز ۱۱</span><span class="completion-status">🥕</span><div class="celebration-message"><p>حالا دیگر مغزت به نظم عادت کرده است!</p></div></label>
+                    <label class="day-item" for="day12"><input type="checkbox" id="day12" data-day="12" hidden><span class="day-number">روز ۱۲</span><span class="completion-status">🥕</span><div class="celebration-message"><p>همچنان در مسیر درست! این همان کار عمیق است.</p></div></label>
+                    <label class="day-item" for="day13"><input type="checkbox" id="day13" data-day="13" hidden><span class="day-number">روز ۱۳</span><span class="completion-status">🥕</span><div class="celebration-message"><p>فقط یک روز تا نیمه راه! چه کارنامه‌ای!</p></div></label>
+                    <label class="day-item" for="day14"><input type="checkbox" id="day14" data-day="14" hidden><span class="day-number">روز ۱۴</span><span class="completion-status">🥕</span><div class="celebration-message"><p>🌟 نیمه راه چالش را رد کردی! تو فوق‌العاده‌ای!</p></div></label>
+                    <label class="day-item" for="day15"><input type="checkbox" id="day15" data-day="15" hidden><span class="day-number">روز ۱۵</span><span class="completion-status">🥕</span><div class="celebration-message"><p>از این به بعد عادت‌ها، تو را پیش می‌برند.</p></div></label>
+                    <label class="day-item" for="day16"><input type="checkbox" id="day16" data-day="16" hidden><span class="day-number">روز ۱۶</span><span class="completion-status">🥕</span><div class="celebration-message"><p>تو در حال ساختن یک آینده پربار هستی.</p></div></label>
+                    <label class="day-item" for="day17"><input type="checkbox" id="day17" data-day="17" hidden><span class="day-number">روز ۱۷</span><span class="completion-status">🥕</span><div class="celebration-message"><p>هر روز کوچک، قدمی بزرگ است. آفرین!</p></div></label>
+                    <label class="day-item" for="day18"><input type="checkbox" id="day18" data-day="18" hidden><span class="day-number">روز ۱۸</span><span class="completion-status">🥕</span><div class="celebration-message"><p>چند روز دیگر تا هفته سوم! سخت کار می‌کنی.</p></div></label>
+                    <label class="day-item" for="day19"><input type="checkbox" id="day19" data-day="19" hidden><span class="day-number">روز ۱۹</span><span class="completion-status">🥕</span><div class="celebration-message"><p>قورباغه‌ها یکی پس از دیگری قورت داده می‌شوند.</p></div></label>
+                    <label class="day-item" for="day20"><input type="checkbox" id="day20" data-day="20" hidden><span class="day-number">روز ۲۰</span><span class="completion-status">🥕</span><div class="celebration-message"><p>فقط ۱۰ روز تا خط پایان! تو قهرمان تمرکزی.</p></div></label>
+                    <label class="day-item" for="day21"><input type="checkbox" id="day21" data-day="21" hidden><span class="day-number">روز ۲۱</span><span class="completion-status">🥕</span><div class="celebration-message"><p>🏆 تبریک! قانون ۲۱ روز را شکستی! عادت تو تثبیت شد.</p></div></label>
+                    <label class="day-item" for="day22"><input type="checkbox" id="day22" data-day="22" hidden><span class="day-number">روز ۲۲</span><span class="completion-status">🥕</span><div class="celebration-message"><p>حالا دیگر تمرکز برایت کار آسانی است.</p></div></label>
+                    <label class="day-item" for="day23"><input type="checkbox" id="day23" data-day="23" hidden><span class="day-number">روز ۲۳</span><span class="completion-status">🥕</span><div class="celebration-message"><p>از کیفیت کار عمیقت لذت ببر!</p></div></label>
+                    <label class="day-item" for="day24"><input type="checkbox" id="day24" data-day="24" hidden><span class="day-number">روز ۲۴</span><span class="completion-status">🥕</span><div class="celebration-message"><p>فقط ۶ روز باقی مانده! غیرقابل توقف هستی.</p></div></label>
+                    <label class="day-item" for="day25"><input type="checkbox" id="day25" data-day="25" hidden><span class="day-number">روز ۲۵</span><span class="completion-status">🥕</span><div class="celebration-message"><p>به این حجم از ثبات و پایداری افتخار کن.</p></div></label>
+                    <label class="day-item" for="day26"><input type="checkbox" id="day26" data-day="26" hidden><span class="day-number">روز ۲۶</span><span class="completion-status">🥕</span><div class="celebration-message"><p>تو الگوی نظم و بهره‌وری هستی!</p></div></label>
+                    <label class="day-item" for="day27"><input type="checkbox" id="day27" data-day="27" hidden><span class="day-number">روز ۲۷</span><span class="completion-status">🥕</span><div class="celebration-message"><p>نزدیک به پایان! از هر لحظه لذت ببر.</p></div></label>
+                    <label class="day-item" for="day28"><input type="checkbox" id="day28" data-day="28" hidden><span class="day-number">روز ۲۸</span><span class="completion-status">🥕</span><div class="celebration-message"><p>فقط دو قدم کوچک تا پایان چالش ۳۰ روزه!</p></div></label>
+                    <label class="day-item" for="day29"><input type="checkbox" id="day29" data-day="29" hidden><span class="day-number">روز ۲۹</span><span class="completion-status">🥕</span><div class="celebration-message"><p>آخرین روز پیش از موفقیت بزرگ! تمامش کن!</p></div></label>
+                    <label class="day-item" for="day30"><input type="checkbox" id="day30" data-day="30" hidden><span class="day-number">روز ۳۰</span><span class="completion-status">🥕</span><div class="celebration-message"><p style="font-size: 1.1em;">🥳 **پایان چالش ۳۰ روزه! شما یک عادت جدید ساختید!**</p></div></label>
+                </div>
+                <p class="challenge-info final-message">تبریک می‌گویم! چالش ۳۰ روزه را با موفقیت به پایان رساندید. نظم و تمرکز، راز موفقیت‌های بزرگ است.</p>
+            </section>
+
+            <section class="user-tools">
+                <div class="notes-section">
+                    <h3>یادداشت قورباغه امروز:</h3>
+                    <textarea id="dailyNote" placeholder="امروز سخت‌ترین کاری که انجام دادم این بود که... (این یادداشت با تیک زدن روز، ذخیره می‌شود)"></textarea>
+                    <button id="saveNoteBtn">ذخیره موقت یادداشت</button>
+                </div>
+                <div class="reset-section">
+                    <h3>شروع مجدد چالش</h3>
+                    <p>با این دکمه تمام پیشرفت و یادداشت‌های شما پاک شده و چالش از روز اول شروع می‌شود.</p>
+                    <button id="resetChallengeBtn">ریست کردن چالش ⚠️</button>
+                </div>
+            </section>
+        
+        </main> <section id="stats-page" class="page">
+            <h2>آمار پیشرفت شما</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>طولانی‌ترین استریک ⚡</h3>
+                    <p>طولانی‌ترین مدتی که پشت سر هم تیک زدید:</p>
+                    <div class="stat-number" id="stats-streak-number">۰</div>
+                    <p>روز</p>
+                </div>
+                <div class="stat-card calendar-card">
+                    <h3>تقویم پیشرفت 🗓️</h3>
+                    <div class="calendar-grid" id="stats-calendar">
+                        </div>
+                </div>
+            </div>
+            <div class="stat-card notes-archive-card">
+                <h3>بایگانی قورباغه‌ها (یادداشت‌ها) 🐸</h3>
+                <div id="stats-notes-archive">
+                    </div>
+            </div>
+        </section>
+
+    </div> <audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
